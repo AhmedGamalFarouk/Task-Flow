@@ -2,6 +2,12 @@
 
 A simple and intuitive To-Do List application built with Flutter. This app helps users manage their daily tasks efficiently, allowing them to add, mark as complete, and delete tasks.
 
+## Screenshots
+<img width="425" height="952" alt="Screenshot_1756581946" src="https://github.com/user-attachments/assets/affeae4d-99a2-436a-96c6-24780e11c5e5" />
+<img width="425" height="952" alt="Screenshot_1756581935" src="https://github.com/user-attachments/assets/09dc4bc1-d3b9-466e-b193-e651f3f7c984" />
+<img width="425" height="952" alt="Screenshot_1756581929" src="https://github.com/user-attachments/assets/5893588e-cec1-4e87-beb3-82e3e691725b" />
+
+
 ## Features
 
 *   **Add New Tasks:** Easily add new tasks to your to-do list.
